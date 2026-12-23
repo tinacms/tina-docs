@@ -14,7 +14,7 @@ export const NavTitle: React.FC<NavTitleProps> = ({
     "group flex cursor-pointer items-center py-0.5 leading-tight transition duration-150 ease-out hover:opacity-100 w-full";
 
   const headerLevelClasses = {
-    0: `${FONT_WEIGHTS.light} text-neutral-text ${FONT_SIZES.xl} pt-4 opacity-100`,
+    0: `${FONT_WEIGHTS.bold} text-neutral-text ${FONT_SIZES.xl} pt-4 opacity-100`,
     1: {
       default: `${FONT_SIZES.base} ${FONT_WEIGHTS.light} pl-3 pt-1 text-neutral-text-secondary hover:text-neutral-text `,
       selected: `${FONT_SIZES.base} ${FONT_WEIGHTS.semibold} pl-3 pt-1 text-brand-primary `,
