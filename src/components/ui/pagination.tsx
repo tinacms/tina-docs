@@ -87,7 +87,7 @@ export function Pagination() {
             <span className="mb-1 block text-sm text-neutral-text-secondary">
               <span aria-hidden="true">←</span> Back
             </span>
-            <span className="block text-lg font-semibold leading-snug text-neutral-text transition-colors duration-150 ease-out group-hover:text-brand-primary">
+            <span className="block text-lg font-semibold leading-snug text-neutral-text transition-colors duration-150 ease-out group-hover:text-brand-primary group-hover:underline group-hover:underline-offset-4">
               {prevPage.title}
             </span>
           </div>
@@ -105,7 +105,7 @@ export function Pagination() {
             <span className="mb-1 block text-sm text-neutral-text-secondary">
               Next <span aria-hidden="true">→</span>
             </span>
-            <span className="block text-lg font-semibold leading-snug text-neutral-text transition-colors duration-150 ease-out group-hover:text-brand-primary">
+            <span className="block text-lg font-semibold leading-snug text-neutral-text transition-colors duration-150 ease-out group-hover:text-brand-primary group-hover:underline group-hover:underline-offset-4">
               {nextPage.title}
             </span>
           </div>
